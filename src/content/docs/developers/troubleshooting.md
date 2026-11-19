@@ -52,7 +52,7 @@ Include the Vast version, platform, clear reproduction steps, expected behavior,
 
 ## A downloaded file is missing from the side panel
 
-Confirm you are running the current direct release, 0.5.5. The download fixes introduced in 0.3.0 cover workspaces created early at startup and recover active records after an interface reload. Inspect the Downloads panel and the chosen filesystem location separately. Temporary-session records are not durable history, and clearing a record does not delete its file.
+Confirm you are running the current direct release, 0.6.0. The download fixes introduced in 0.3.0 cover workspaces created early at startup and recover active records after an interface reload. Inspect the Downloads panel and the chosen filesystem location separately. Temporary-session records are not durable history, and clearing a record does not delete its file.
 
 ## Retry fails for a signed-in download
 
@@ -60,7 +60,15 @@ Return to the original workspace, verify that the website is still signed in, an
 
 ## The standalone updater returns 404
 
-The updater needs its version's public GitHub manifest and ZIP. A private candidate is not a public update feed. Check the [official release](https://github.com/vstxx/vast-public/releases/tag/v0.5.5), network access, and the URL shown in its log. A pre-publication `stable-v2.yml` 404 should clear after restarting against the public release. Do not replace a failed download with a file from an untrusted mirror.
+The updater needs its version's public GitHub manifest and ZIP. A private candidate is not a public update feed. Check the [official release](https://github.com/vstxx/vast-public/releases/tag/v0.6.0), network access, and the URL shown in its log. A pre-publication `stable-v2.yml` 404 should clear after restarting against the public release. Do not replace a failed download with a file from an untrusted mirror.
+
+## Video & Audio asks to download its runtime
+
+Since 0.6.0 the Video & Audio runtime is a separate signed module. Open Video & Audio and choose **Download & Install** once; your jobs, settings and media are kept. If verification fails, choose **Retry**; Vast never runs a module that does not match its signature. See [Video & Audio](/labs/video-and-audio/).
+
+## The Linux AppImage does not update itself
+
+Self-update needs write access to the AppImage and its folder, and Vast must have been started from that AppImage. A copy in `/opt` or another read-only location is not updated; replace the file or use your AppImage manager. See [Linux updates](/get-started/installation-and-updates/#linux-updates).
 
 ## I installed Vast from Microsoft Store
 
@@ -74,8 +82,8 @@ If Vast shows **Update could not finish**, another Vast process was still runnin
 
 ## Vast does not appear after an update
 
-This affected 0.5.4, which was withdrawn: after its automatic update, Vast could keep running without a window, and opening it again did nothing. Restart Windows, or end **Vast** in Task Manager, then open Vast. It updates to 0.5.5, which always shows its window after an update.
+This affected 0.5.4, which was withdrawn: after its automatic update, Vast could keep running without a window, and opening it again did nothing. Restart Windows, or end **Vast** in Task Manager, then open Vast. It updates to the current release, which always shows its window after an update.
 
 ## Purist or a menu does not respond
 
-Confirm you are running the current direct release, 0.5.5. Try Ctrl/Cmd+L and test the Horizontal layout to isolate the issue. Report the layout, display scaling, window size, and exact control. The relevant Purist hit-testing and More Tabs/context-menu fixes were introduced in 0.3.0.
+Confirm you are running the current direct release, 0.6.0. Try Ctrl/Cmd+L and test the Horizontal layout to isolate the issue. Report the layout, display scaling, window size, and exact control. The relevant Purist hit-testing and More Tabs/context-menu fixes were introduced in 0.3.0.

@@ -7,7 +7,7 @@ Some capabilities are intentionally conservative in the current release.
 
 ## Platform support
 
-Windows x64 is the actively tested packaging target. macOS and Linux build targets exist but are not release-supported at the same level.
+Windows x64 is the most extensively tested packaging target. Linux x64 ships as an AppImage from 0.6.0 and uses the standard Electron runtime: the patched runtime that provides full Chrome Web Store compatibility for extensions such as password managers is Windows-only, and Video & Audio is not available on Linux. macOS build targets exist but are not release-supported.
 
 ## Storage
 
@@ -41,13 +41,13 @@ Cookies and browser session state are included in normal profile handling where 
 
 Labs features may change faster than the stable browsing surface. Their UI, storage model, or compatibility behavior can change between releases.
 
-## Distribution and update limits in 0.5.5
+## Distribution and update limits in 0.6.0
 
-The direct Windows release is intentionally unsigned. Store certification and availability are separate from GitHub publication. The direct standalone updater does not update Microsoft Store/MSIX or Portable installations.
+The direct Windows release is intentionally unsigned. Store certification and availability are separate from GitHub publication; Microsoft Store still offers 0.5.5. Linux AppImages update themselves only when Vast can write to the AppImage and its folder. The direct standalone updater does not update Microsoft Store/MSIX or Portable installations.
 
-The installed 0.4.2 automatic updater can fail during the next-start installer handoff. Its legacy feed stays pinned to 0.4.2; install 0.5.5 manually once to receive future automatic updates through the new feed. Direct and Store installations have separate default profile roots.
+The installed 0.4.2 automatic updater can fail during the next-start installer handoff. Its legacy feed stays pinned to 0.4.2; install 0.6.0 manually once to receive future automatic updates through the new feed. Direct and Store installations have separate default profile roots.
 
-An update installs only after every Vast process has closed; otherwise it waits for the next start and changes nothing. 0.5.4 was withdrawn on the day it was published: after its automatic update, Vast could keep running without showing a window. If that happened, restart Windows or end Vast in Task Manager, then open Vast; it updates to 0.5.5.
+An update installs only after every Vast process has closed; otherwise it waits for the next start and changes nothing. 0.5.4 was withdrawn on the day it was published: after its automatic update, Vast could keep running without showing a window. If that happened, restart Windows or end Vast in Task Manager, then open Vast; it updates to the current release.
 
 Extensions, including Adblocker for Vast, do not run in private or temporary workspaces. A private download's saved file can remain on disk even though its history is not persisted. Retrying a download cannot restore expired authentication or a destroyed temporary session.
 

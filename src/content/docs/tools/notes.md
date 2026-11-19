@@ -11,6 +11,10 @@ Create a blank note or start a note linked to the active page. Each note can inc
 
 The editor supports common Markdown patterns for headings, emphasis, lists, quotes, links, and fenced code. Vast renders a local preview beside the editor. Undo and redo history is kept for the current editing session.
 
+## Layout
+
+The Notes page has three columns: the notes list, the editor and the note details. Since 0.6.0 you can hide the notes list and the details panel with their **Hide notes list** and **Hide details** buttons. A hidden panel becomes a slim rail with buttons to show it again, create a note and search, and the editor takes the freed width, including on wide windows. Vast remembers which panels are hidden.
+
 ## Organize the notebook
 
 You can:

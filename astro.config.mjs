@@ -40,7 +40,7 @@ export default defineConfig({
         {
           label: 'Get Started',
           collapsed: true,
-          items: ['get-started/getting-started', 'get-started/installation-and-updates', 'get-started/versioning', 'releases/0-5-5', 'releases/0-5-0', 'releases/0-4-3'],
+          items: ['get-started/getting-started', 'get-started/installation-and-updates', 'get-started/versioning', 'releases/0-6-0', 'releases/0-5-5', 'releases/0-5-0'],
         },
         {
           label: 'Using Vast',

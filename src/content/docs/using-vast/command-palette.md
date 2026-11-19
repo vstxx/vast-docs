@@ -28,7 +28,23 @@ Examples include:
 
 ## Search behavior
 
-The palette supports fuzzy matching rather than exact-only search. Recent and favorite commands can surface faster over time.
+Since 0.6.0 the palette ranks results with a new engine. It ignores accents, matches several words in any order and initials, and prefers title matches over URL matches. Recent and favorite commands can surface faster, but usage alone never admits a result that does not match.
+
+It searches all of your history and bookmarks, shows the same page only once, and orders sections by their best match. Typing an address offers **Open** for it; otherwise the palette offers a search with your engine.
+
+## Scopes
+
+Start the query with a scope to search one source:
+
+| Prefix | Searches |
+| --- | --- |
+| `@tabs` | Open tabs |
+| `@history` | History |
+| `@bookmarks` | Bookmarks |
+| `@notes` | Notes |
+| `>` | Commands |
+
+Press **Shift+Delete** on a highlighted history result to remove it from history.
 
 ## Internal pages
 

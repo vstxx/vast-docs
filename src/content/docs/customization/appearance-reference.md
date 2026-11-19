@@ -14,7 +14,7 @@ Vast's appearance controls are intentionally granular. They let you tune the bro
 | Background tint             | Main chrome background tone                                                                                           | Reduce pure-black/gray feel            |
 | Surface tint                | Panels and elevated surfaces                                                                                          | Separate content layers                |
 | Force dark mode on websites | Best-effort website darkening                                                                                         | Dark workflow on sites without a theme |
-| Animations                  | General motion                                                                                                        | Preference/performance/accessibility   |
+| Motion                      | Off, Standard, or Enhanced interface motion                                                                           | Preference/performance/accessibility   |
 | Opening animation           | Startup visual                                                                                                        | Cosmetic startup experience            |
 | Opening sound               | Startup sound volume                                                                                                  | Cosmetic audio feedback                |
 | Bookmarks bar               | Bar visibility                                                                                                        | Persistent quick access                |
@@ -51,7 +51,7 @@ The side panel holds notes, bookmarks, and history. Its visibility button is bes
 
 ## Accessibility and compatibility
 
-Visual customization should never be required to access a browser action. Reduced-motion and reduced-transparency preferences take priority over decorative effects where supported.
+Visual customization should never be required to access a browser action. Reduced-motion and reduced-transparency preferences take priority over decorative effects where supported. **Motion** offers Off, Standard and Enhanced; the system reduced-motion preference and low-effects mode still take precedence.
 
 Website force-dark behavior can occasionally produce poor contrast or broken site styling. Disable it for compatibility when needed.
 

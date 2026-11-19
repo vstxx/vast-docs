@@ -17,7 +17,7 @@ This is the complete high-level map of the current Settings surface. Labs-gated 
 | Secondary accent                   | Supporting highlight                                      |
 | Background tint                    | Main background tone                                      |
 | Surface tint                       | Panel/surface tone                                        |
-| Animations                         | General motion                                            |
+| Motion                             | Off, Standard, or Enhanced interface motion               |
 | Opening animation                  | Startup animation                                         |
 | Opening sound                      | Startup audio volume                                      |
 | Bookmarks bar                      | Bar visibility                                            |
@@ -119,4 +119,4 @@ Edit the keyboard map or reset all shortcuts.
 
 ## Data
 
-Active Vast data directory, open folder, change directory, clear history, Session Timeline, full `.vastbackup` export/import, local JSON restore point, and backup/migration status reporting.
+Active Vast data directory, open folder, change directory, Run setup again, clear history, Session Timeline, full `.vastbackup` export/import, local JSON restore point, and backup/migration status reporting.

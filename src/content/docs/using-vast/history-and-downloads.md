@@ -20,9 +20,22 @@ A history entry can include:
 
 **Privacy → Disable history globally** stops normal browsing-history recording. This is separate from temporary-workspace behavior and from clearing history that already exists.
 
+### Remove history
+
+Since 0.6.0 you can remove exactly what you want from the History page:
+
+* a single page, from its row (hover) or its context menu;
+* every page from a site;
+* the pages matching the current search;
+* a time range.
+
+Each deletion is saved immediately and offers **Undo**. Removing all history asks for one confirmation and also removes it from Vast's storage backups. In the Command Palette, **Shift+Delete** removes the highlighted history entry.
+
 ### Clear history
 
 History can be cleared from Settings or the Command Palette.
+
+Pages that rewrite their own address many times a second with `history.replaceState` update one history entry instead of adding new ones, so they no longer push your real history out of the list.
 
 ### Fake browsing history
 

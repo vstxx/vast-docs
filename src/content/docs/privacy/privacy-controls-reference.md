@@ -31,8 +31,8 @@ The extension does not run in private or temporary workspaces. Browser cookie, f
 
 ## Fingerprinting
 
-* **Standard** targets commonly abused fingerprinting surfaces while prioritizing compatibility.
-* **Strict** applies stronger, stable per-site protections.
+* **Standard** targets commonly abused fingerprinting surfaces while prioritizing compatibility. Since 0.6.0 it reports the real number of CPU cores, which web workers could observe anyway, so sites that split work across workers are not slowed down.
+* **Strict** applies stronger, stable per-site protections, including a masked CPU core count.
 * **Maximum** aims for a more uniform exposed profile and has the greatest compatibility risk.
 
 Domain exceptions exist because authentication, conferencing, graphics, and anti-fraud systems can depend on browser-exposed characteristics.

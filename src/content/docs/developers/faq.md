@@ -49,7 +49,7 @@ Check the individual feature switch, Experimental features, or Developer Mode. F
 
 ## What changed in the current release?
 
-See the [Vast 0.5.5 release notes](/releases/0-5-5/) for what changed in the current release.
+See the [Vast 0.6.0 release notes](/releases/0-6-0/) for what changed in the current release.
 
 ## Where did the native Adblocker settings go?
 

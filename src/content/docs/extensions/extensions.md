@@ -32,6 +32,14 @@ On the current browser engine, a Manifest V2 extension that blocks web requests 
 
 Bitwarden, Proton Pass, and iCloud Passwords have smoke-test evidence only. Every website, vault workflow, and integration is not certified. These extensions are unavailable in private/ephemeral workspaces.
 
+## Translator for Vast
+
+Translator for Vast is a first-party extension in the Extensions Hub for Vast 0.6.0 and later. It translates whole pages, selections and single words, can show the translation beside the original, and restores the original page without reloading. Translation runs on your device with Mozilla's Bergamot engine. Language models are downloaded on demand from Mozilla's public storage, checked against hashes included in the package, and stored per workspace for offline use; page text is not sent to a translation service. English and Polish work in both directions, and many other languages translate to or from English. Private workspaces, iframes and closed shadow roots are not supported. It was tested on Windows with Vast's patched runtime.
+
+## Page menu entries
+
+Since 0.6.0, entries that Chrome extensions add to the right-click menu with `chrome.contextMenus` appear in Vast's page menu for the tab they apply to.
+
 ## Compatibility
 
 Each extension can be marked as:

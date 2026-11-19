@@ -11,7 +11,7 @@ Turning a Labs feature off hides and blocks it, but does not automatically delet
 
 ## Video & Audio
 
-A local media utility for editing, converting, recording, and downloading video or audio. It runs as a bundled local service and is presented inside Vast.
+A local media utility for editing, converting, recording, and downloading video or audio. It runs as a local service from a separately downloaded, signed module (Windows) and is presented inside Vast.
 
 ## Network Devices
 
