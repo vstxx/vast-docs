@@ -61,12 +61,12 @@ The Store identity version is configured separately from the three-part browser 
 
 For Store submissions, Vast uses a four-part package version with a final component of `0`. Each new package version must exceed the highest version already consumed by Partner Center, including previously uploaded packages. A Store package version does not describe the scale of browser changes.
 
-For the 0.6.0 direct release:
+For the 1.1.0 direct release:
 
 ```
-Browser product version: 0.6.0
-Previous direct browser release: 0.5.5
-Microsoft Store package: separate certification and rollout (0.5.5 is package 1.2.13.0)
+Browser product version: 1.1.0
+Previous direct browser release: 0.6.0
+Microsoft Store package: 1.2.14.0, separate certification and rollout (0.5.5 was 1.2.13.0)
 ```
 
 When referring to a Vast release in documentation, release notes, or other public material, use the three-part version unless the exact Microsoft Store package version is specifically relevant.

@@ -30,9 +30,9 @@ Review the individual feature switch in Settings. Fresh onboarding selects indiv
 
 Confirm the feature is enabled, trigger a scan manually, allow the OS firewall prompt if appropriate, and check that you are on the same local network as the device. Active probing is off by default and should not be required for every device type.
 
-## The built-in Password Manager is missing
+## Vast does not offer to save a password
 
-It is retired in 0.5.0, including `vast://passwords`. Use an external extension and its own unlock or recovery flow. Bitwarden, Proton Pass, and iCloud Passwords have smoke-test evidence only. See [Password Manager (retired)](/labs/password-manager/).
+Vast offers to save a login only after the sign-in worked, never in private or ephemeral workspaces, and not on sites where you chose **Never**. A password-manager extension that turns off browser password saving also turns Vast's manager off for that workspace. On Linux, a system key store (GNOME Keyring or KWallet) is required. See [Password Manager](/labs/password-manager/).
 
 ## An extension does not work fully
 
@@ -52,7 +52,7 @@ Include the Vast version, platform, clear reproduction steps, expected behavior,
 
 ## A downloaded file is missing from the side panel
 
-Confirm you are running the current direct release, 0.6.0. The download fixes introduced in 0.3.0 cover workspaces created early at startup and recover active records after an interface reload. Inspect the Downloads panel and the chosen filesystem location separately. Temporary-session records are not durable history, and clearing a record does not delete its file.
+Confirm you are running the current direct release, 1.1.0. The download fixes introduced in 0.3.0 cover workspaces created early at startup and recover active records after an interface reload. Inspect the Downloads panel and the chosen filesystem location separately. Temporary-session records are not durable history, and clearing a record does not delete its file.
 
 ## Retry fails for a signed-in download
 
@@ -86,4 +86,4 @@ This affected 0.5.4, which was withdrawn: after its automatic update, Vast could
 
 ## Purist or a menu does not respond
 
-Confirm you are running the current direct release, 0.6.0. Try Ctrl/Cmd+L and test the Horizontal layout to isolate the issue. Report the layout, display scaling, window size, and exact control. The relevant Purist hit-testing and More Tabs/context-menu fixes were introduced in 0.3.0.
+Confirm you are running the current direct release, 1.1.0. Try Ctrl/Cmd+L and test the Horizontal layout to isolate the issue. Report the layout, display scaling, window size, and exact control. The relevant Purist hit-testing and More Tabs/context-menu fixes were introduced in 0.3.0.

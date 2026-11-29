@@ -6,7 +6,7 @@ description: "Distinguish stable, experimental, Labs-gated, developer-only, and 
 Vast deliberately distinguishes stable features from opt-in and experimental surfaces.
 
 :::note[Source verification]
-This reference describes Vast Browser `0.6.0`. Feature gates and defaults can change in later releases; extension compatibility also depends on the particular extension.
+This reference describes Vast Browser `1.1.0`. Feature gates and defaults can change in later releases; extension compatibility also depends on the particular extension.
 :::
 
 | Feature                                     | Status       | How it becomes available                    |
@@ -29,14 +29,17 @@ This reference describes Vast Browser `0.6.0`. Feature gates and defaults can ch
 | Video & Audio                               | Labs         | Review the individual switch, then **Download & Install** the module (Windows) |
 | Network Devices                             | Labs         | Review the individual switch for Network Devices      |
 | Automation                                  | Labs         | Review the individual switch for Automation           |
-| Built-in Password Manager | Retired | Use an external extension |
+| Built-in Password Manager | Available from `1.1.0` | `vast://passwords` or Settings → Security → Passwords |
+| Screen sharing of tabs, windows and screens | Available from `1.1.0` | Site permission; choose in the sharing picker |
+| Mouse lock, keyboard lock, multi-display full screen | Available from `1.1.0` | Site permissions |
+| HTTPS-First and Secure DNS | Available from `1.1.0` | Settings → Security |
 | Advanced Diagnostics                        | Labs         | Review the individual switch for Advanced Diagnostics |
 | Spoofing tools                              | Labs         | Review the individual switch for Spoofing             |
 | Purist layout                               | Experimental | Enable Experimental features                |
 | Deeper developer actions                    | Developer    | Enable Developer Mode                       |
 | Experimental themes                         | Coming soon  | Not active in the current build             |
 
-Native ad-block filter lists and Cat Addon are not available in 0.6.0. Manifest V2 extensions that block web requests stay installed but are not loaded; see [Extensions](/extensions/extensions/). Content blocking beyond the built-in common-tracker policy is provided by an installed extension. Store, Portable and Linux AppImage update behavior differs from installed Windows direct builds; see [Installation & Updates](/get-started/installation-and-updates/).
+Native ad-block filter lists and Cat Addon are not available in 1.1.0. Manifest V2 extensions that block web requests stay installed but are not loaded; see [Extensions](/extensions/extensions/). Content blocking beyond the built-in common-tracker policy is provided by an installed extension. Store, Portable and Linux AppImage update behavior differs from installed Windows direct builds; see [Installation & Updates](/get-started/installation-and-updates/).
 
 ## What a Labs switch means
 

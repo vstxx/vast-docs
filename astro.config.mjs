@@ -40,7 +40,7 @@ export default defineConfig({
         {
           label: 'Get Started',
           collapsed: true,
-          items: ['get-started/getting-started', 'get-started/installation-and-updates', 'get-started/versioning', 'releases/0-6-0', 'releases/0-5-5', 'releases/0-5-0'],
+          items: ['get-started/getting-started', 'get-started/installation-and-updates', 'get-started/versioning', 'releases/1-1-0', 'releases/0-6-0', 'releases/0-5-5'],
         },
         {
           label: 'Using Vast',
@@ -83,7 +83,7 @@ export default defineConfig({
         {
           label: 'Vast Labs',
           collapsed: true,
-          items: ['labs/vast-labs', 'labs/automation', { label: 'Password Manager (retired)', slug: 'labs/password-manager' }, 'labs/network-devices', 'labs/video-and-audio'],
+          items: ['labs/vast-labs', 'labs/automation', 'labs/password-manager', 'labs/network-devices', 'labs/video-and-audio'],
         },
         {
           label: 'Customization',
