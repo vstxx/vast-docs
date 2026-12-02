@@ -1,0 +1,35 @@
+---
+import symbol from '../assets/vast-icon.png';
+
+const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
+---
+
+<a href={siteTitleHref} class="site-title sl-flex" aria-label={siteTitle} translate="no">
+  <img src={symbol.src} width={symbol.width} height={symbol.height} alt="" />
+  <span class="wordmark" aria-hidden="true"></span>
+  <span aria-hidden="true"><span class="brand-descriptor">Browser </span>Docs</span>
+</a>
+
+<style>
+  .site-title {
+    align-items: center;
+    color: var(--sl-color-white);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .wordmark {
+    display: block;
+    flex: none;
+    width: 4.5rem;
+    aspect-ratio: 1358 / 203;
+    background: currentColor;
+    mask: url('/logos/vast-wordmark.svg') center / contain no-repeat;
+  }
+
+  @media (max-width: 380px) {
+    .brand-descriptor {
+      display: none;
+    }
+  }
+</style>

@@ -11,9 +11,8 @@ export default defineConfig({
       title: 'Vast Browser Docs',
       description,
       favicon: '/favicon.png',
-      logo: {
-        src: './src/assets/vast-icon.png',
-        alt: 'Vast',
+      components: {
+        SiteTitle: './src/components/BrandTitle.astro',
       },
       social: [
         { icon: 'external', label: 'Vast website', href: 'https://vastbrowser.com' },
@@ -30,9 +29,13 @@ export default defineConfig({
       head: [
         { tag: 'meta', attrs: { property: 'og:site_name', content: 'Vast Browser Docs' } },
         { tag: 'meta', attrs: { property: 'og:type', content: 'website' } },
-        { tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.vastbrowser.com/og.png' } },
+        { tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.vastbrowser.com/og.png?v=2' } },
+        { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
+        { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
+        { tag: 'meta', attrs: { property: 'og:image:alt', content: 'Vast Browser wordmark and purple symbol on black' } },
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
-        { tag: 'meta', attrs: { name: 'twitter:image', content: 'https://docs.vastbrowser.com/og.png' } },
+        { tag: 'meta', attrs: { name: 'twitter:image', content: 'https://docs.vastbrowser.com/og.png?v=2' } },
+        { tag: 'meta', attrs: { name: 'twitter:image:alt', content: 'Vast Browser wordmark and purple symbol on black' } },
         { tag: 'link', attrs: { rel: 'sitemap', href: '/sitemap-index.xml' } },
       ],
       sidebar: [
