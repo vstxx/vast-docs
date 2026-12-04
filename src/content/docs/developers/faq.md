@@ -33,7 +33,7 @@ Yes, with compatibility varying by extension. Vast can also support Vast-specifi
 
 ## Can Vast store passwords?
 
-Yes. Since 1.1.0 Vast has a built-in password manager, encrypted with the operating system's key store. External Bitwarden, Proton Pass, and iCloud Passwords extensions remain available, with smoke-test evidence only. See [Password Manager](/labs/password-manager/).
+Vast remembers credentials entered in its site sign-in dialog. For website forms, use an extension such as Bitwarden, Proton Pass or iCloud Passwords. You can export website passwords saved by 1.1.0 from Settings → Security. See [Password Manager](/labs/password-manager/).
 
 ## Does Automation run arbitrary scripts?
 

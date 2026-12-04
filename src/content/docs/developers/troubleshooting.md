@@ -52,7 +52,7 @@ Include the Vast version, platform, clear reproduction steps, expected behavior,
 
 ## A downloaded file is missing from the side panel
 
-Confirm you are running the current direct release, 1.1.0. The download fixes introduced in 0.3.0 cover workspaces created early at startup and recover active records after an interface reload. Inspect the Downloads panel and the chosen filesystem location separately. Temporary-session records are not durable history, and clearing a record does not delete its file.
+Confirm you are running the current direct release, 1.2.4. The download fixes introduced in 0.3.0 cover workspaces created early at startup and recover active records after an interface reload. Inspect the Downloads panel and the chosen filesystem location separately. Temporary-session records are not durable history, and clearing a record does not delete its file.
 
 ## Retry fails for a signed-in download
 
@@ -86,4 +86,4 @@ This affected 0.5.4, which was withdrawn: after its automatic update, Vast could
 
 ## Purist or a menu does not respond
 
-Confirm you are running the current direct release, 1.1.0. Try Ctrl/Cmd+L and test the Horizontal layout to isolate the issue. Report the layout, display scaling, window size, and exact control. The relevant Purist hit-testing and More Tabs/context-menu fixes were introduced in 0.3.0.
+Confirm you are running the current direct release, 1.2.4. Try Ctrl/Cmd+L and test the Horizontal layout to isolate the issue. Report the layout, display scaling, window size, and exact control. The relevant Purist hit-testing and More Tabs/context-menu fixes were introduced in 0.3.0.

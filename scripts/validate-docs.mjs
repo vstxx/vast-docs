@@ -64,18 +64,19 @@ if (!/Manifest V2 extensions that block web requests/.test(extensions)) failures
 const policies = await readFile(join(root, 'extensions/publishing-and-policies.md'), 'utf8');
 if (!policies.includes('GPL-3.0-only') || /MIT License applies to Vast-owned/.test(policies)) failures.push('publishing policies: must identify GPL-3.0-only desktop source separately from third-party licenses');
 const config = await readFile(new URL('../astro.config.mjs', import.meta.url), 'utf8');
-if (!routes.has('/releases/1-1-0/')) failures.push('missing current 1.1.0 release page');
-if (!config.includes("'releases/1-1-0'")) failures.push('missing 1.1.0 sidebar release entry');
+if (!routes.has('/releases/1-1-0/')) failures.push('missing historical 1.1.0 release page');
+if (!routes.has('/releases/1-2-4/')) failures.push('missing current 1.2.4 release page');
+if (!config.includes("'releases/1-2-4'")) failures.push('missing 1.2.4 sidebar release entry');
 if (!routes.has('/releases/0-6-0/')) failures.push('missing historical 0.6.0 release page');
 if (!routes.has('/releases/0-5-5/')) failures.push('missing historical 0.5.5 release page');
-const currentRelease = await readFile(join(root, 'releases/1-1-0.md'), 'utf8');
+const currentRelease = await readFile(join(root, 'releases/1-2-4.md'), 'utf8');
 for (const heading of ["What's new", 'Improvements and fixes', 'Important upgrade information', 'Known limitations', 'Verified release artifacts']) {
-  if (!currentRelease.includes(`## ${heading}`)) failures.push(`1.1.0 release notes: missing ${heading} section`);
+  if (!currentRelease.includes(`## ${heading}`)) failures.push(`1.2.4 release notes: missing ${heading} section`);
 }
-for (const asset of ['Vast-Setup-1.1.0.exe', 'Vast-1.1.0-Portable.exe', 'VastUpdater-1.1.0.exe', 'Vast-1.1.0-x86_64.AppImage']) {
-  if (!currentRelease.includes(`/download/v1.1.0/${asset}`)) failures.push(`1.1.0 release notes: missing verified artifact ${asset}`);
+for (const asset of ['Vast-Setup-1.2.4.exe', 'Vast-1.2.4-Portable.exe', 'VastUpdater-1.2.4.exe', 'Vast-1.2.4-x86_64.AppImage']) {
+  if (!currentRelease.includes(`/download/v1.2.4/${asset}`)) failures.push(`1.2.4 release notes: missing verified artifact ${asset}`);
 }
-if (!/Linux/.test(currentRelease) || !/password manager/i.test(currentRelease)) failures.push('1.1.0 release notes: must describe Linux and the built-in password manager');
+if (!/Linux/.test(currentRelease) || !/password[- ]manager/i.test(currentRelease)) failures.push('1.2.4 release notes: must describe Linux and password-manager extensions');
 const previousRelease = await readFile(join(root, 'releases/0-5-5.md'), 'utf8');
 if (!/0\.5\.4 was published earlier the same day and withdrawn/.test(previousRelease)) failures.push('0.5.5 release notes: must disclose the withdrawn 0.5.4');
 const installation = await readFile(join(root, 'get-started/installation-and-updates.md'), 'utf8');

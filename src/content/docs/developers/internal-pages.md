@@ -20,7 +20,7 @@ Vast uses `vast://` routes for browser-owned pages. They are part of the applica
 | `vast://network`          | Network Devices                | Labs                               |
 | `vast://diagnostics`      | Advanced diagnostics/site data | Labs                               |
 
-`vast://passwords` manages saved passwords (since 1.1.0). See [Password Manager](/labs/password-manager/).
+Manage saved site sign-ins and export older website passwords from **Settings → Security**. See [Password Manager](/labs/password-manager/).
 
 Advanced settings can control whether internal pages appear as Command Palette destinations.
 

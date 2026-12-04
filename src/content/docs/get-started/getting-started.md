@@ -7,7 +7,7 @@ Vast opens with one workspace and one New Tab on a clean profile. The default fi
 
 ## Install
 
-Use an official Vast release artifact. On Windows, Vast is distributed as an installer, a portable build, and a Microsoft Store package; on Linux, as an AppImage. The current direct release is `1.1.0`; [Microsoft Store](https://apps.microsoft.com/detail/9MTWRJCKMDTX) offers 0.5.5 until its 1.1.0 update is certified, and delivers its own updates. The Windows installer and portable build are intentionally unsigned, so Windows displays **Unknown publisher** and SmartScreen may warn — check the published SHA-256 or SHA-512 value before running them. An existing 0.4.2 direct install needs one manual upgrade to 0.6.0. See [Installation & Updates](/get-started/installation-and-updates/).
+Use an official Vast release artifact. On Windows, Vast is distributed as an installer, a portable build, and a Microsoft Store package; on Linux, as an AppImage. The current direct release is `1.2.4`. [Microsoft Store](https://apps.microsoft.com/detail/9MTWRJCKMDTX) delivers its own updates after certification. The Windows installer and portable build are intentionally unsigned, so Windows displays **Unknown publisher** and SmartScreen may warn — check the published SHA-256 or SHA-512 value before running them. An existing 0.4.2 direct install needs one manual upgrade to 1.2.4. See [Installation & Updates](/get-started/installation-and-updates/).
 
 Do not treat a locally built development package as an official Vast release.
 
@@ -28,7 +28,7 @@ A new profile opens a short setup once. **Skip setup** dismisses it for good, an
 
 A new profile opens a short setup once. **Skip setup** dismisses it for good, and **Settings → Data → Run setup again** brings it back. Closing or leaving setup also counts as finishing it.
 
-The generic Labs fallback remains fail closed, and global `labs.enabled` does not gate individual features. The built-in [Password Manager](/labs/password-manager/) returned in 1.1.0.
+The generic Labs fallback remains fail closed, and global `labs.enabled` does not gate individual features. Use a [password-manager extension](/labs/password-manager/) for website forms.
 
 ## Set Vast as your default browser
 

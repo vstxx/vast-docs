@@ -1,20 +1,20 @@
 ---
 title: "Installation & Updates"
-description: "Install Vast 1.1.0 on Windows or Linux and choose the correct update path for installer, Portable, AppImage, and Microsoft Store."
+description: "Install Vast 1.2.4 on Windows or Linux and choose the correct update path for installer, Portable, AppImage, and Microsoft Store."
 ---
 
 ## Current release
 
-Vast **1.1.0** is the current direct release for Windows x64 and Linux x64. The previous direct release is 0.6.0. Read the [release notes](/releases/1-1-0/); [0.6.0 notes](/releases/0-6-0/) remain available for historical reference.
+Vast **1.2.4** is the current direct release for Windows x64 and Linux x64. The previous direct release is 1.1.0. Read the [release notes](/releases/1-2-4/); [1.1.0 notes](/releases/1-1-0/) remain available for historical reference.
 
 | Package | Use it for | Updates |
 | --- | --- | --- |
-| [Windows installer](https://github.com/vstxx/vast-public/releases/download/v1.1.0/Vast-Setup-1.1.0.exe) | A normal installed copy of Vast on Windows | Built-in background updates from 0.4.3 onward, or the direct standalone updater |
-| [Windows Portable](https://github.com/vstxx/vast-public/releases/download/v1.1.0/Vast-1.1.0-Portable.exe) | A separate portable copy | Download the newer Portable executable; close the old copy before replacing it |
-| [Linux AppImage](https://github.com/vstxx/vast-public/releases/download/v1.1.0/Vast-1.1.0-x86_64.AppImage) | Vast on a 64-bit Linux distribution | Built-in self-update in place, or your AppImage manager |
+| [Windows installer](https://github.com/vstxx/vast-public/releases/download/v1.2.4/Vast-Setup-1.2.4.exe) | A normal installed copy of Vast on Windows | Built-in background updates from 0.4.3 onward, or the direct standalone updater |
+| [Windows Portable](https://github.com/vstxx/vast-public/releases/download/v1.2.4/Vast-1.2.4-Portable.exe) | A separate portable copy | Download the newer Portable executable; close the old copy before replacing it |
+| [Linux AppImage](https://github.com/vstxx/vast-public/releases/download/v1.2.4/Vast-1.2.4-x86_64.AppImage) | Vast on a 64-bit Linux distribution | Built-in self-update in place, or your AppImage manager |
 | [Microsoft Store](https://apps.microsoft.com/detail/9MTWRJCKMDTX) | A Store-managed installation | Microsoft Store only |
 
-The Store has a separate review and rollout. The Store update to 1.1.0 (Store package 1.2.14.0) is released after Store certification; until then the Store offers 0.5.5 (package 1.2.13.0). Its available version can lag the direct release; check the Store listing and your installed version. A development MSIX is not a Store submission or an official public package.
+Microsoft Store has its own certification, rollout and update channel. Check the listing for the version available to you.
 
 Windows x64 is the most extensively tested release target. Linux x64 ships as an AppImage from 0.6.0 and uses the standard Electron runtime; see [Linux AppImage](#linux-appimage). macOS build targets do not imply release support.
 
@@ -32,13 +32,13 @@ The installer does not include the Video & Audio runtime. Open [Video & Audio](/
 
 ## Background updates for installed direct copies
 
-Eligible packaged direct installations check for updates shortly after startup. When an update is available, Vast downloads it in the background and verifies it before preparing installation for the next launch.
+Eligible packaged direct installations check for updates shortly after startup. When an update is available, Vast downloads it in the background and verifies it before preparing installation for when you quit.
 
-Installed 0.4.3 and later use `stable-v2.yml` for automatic updates to 1.1.0.
+Installed 0.4.3 and later use `stable-v2.yml` for automatic updates to 1.2.4.
 
-**Important for 0.4.2 users:** its automatic updater can fail at the next-start installer handoff. The public legacy feed `latest.yml` is therefore pinned to 0.4.2. Close Vast and run the 1.1.0 installer or standalone updater once; do not wait for 0.4.2 to install 1.1.0 automatically. A direct-install upgrade preserves the profile.
+**Important for 0.4.2 users:** its automatic updater can fail at the next-start installer handoff. The public legacy feed `latest.yml` is therefore pinned to 0.4.2. Close Vast and run the 1.2.4 installer or standalone updater once; do not wait for 0.4.2 to install 1.2.4 automatically. A direct-install upgrade preserves the profile.
 
-Close Vast normally and reopen it to apply a prepared update. An external helper waits for the old browser process before installing. The installer runs only once every Vast process has closed; if one is still running, it waits and changes nothing, and the update is retried on a later start. Windows may require an elevation prompt for protected installation locations. If the handoff cannot start, Vast keeps the current version available; failed attempts are bounded rather than retried indefinitely.
+Close Vast normally to apply a prepared update. Choose **Restart to update** to reopen Vast after installation. If Windows or another Vast process blocks the update, Vast keeps the prepared files and retries on a later close. Protected installation locations can require Windows elevation.
 
 The installation and profile are matched when preparing an update, including custom installation and data paths. Portable, renamed executables, unpacked copies, development builds, and Store installations do not use this normal installed-browser automatic path. Read the update status in Settings when automatic updates are unavailable.
 
@@ -46,7 +46,7 @@ The installation and profile are matched when preparing an update, including cus
 
 ## Standalone updater
 
-The [Vast 1.1.0 standalone updater](https://github.com/vstxx/vast-public/releases/download/v1.1.0/VastUpdater-1.1.0.exe) downloads the public update manifest and verifies the update ZIP before replacing an existing direct installation's runtime. It also removes the Video & Audio runtime that versions before 0.6.0 bundled. It is not a fresh-install package.
+The [Vast 1.2.4 standalone updater](https://github.com/vstxx/vast-public/releases/download/v1.2.4/VastUpdater-1.2.4.exe) downloads the public update manifest and verifies the update ZIP before replacing an existing direct installation's runtime. It also removes the Video & Audio runtime that versions before 0.6.0 bundled. It is not a fresh-install package.
 
 Close Vast and use the updater for an existing direct installation. If installation detection fails, review the log and the updater's explicit installation-path option instead of pointing it at a profile directory.
 
@@ -62,7 +62,7 @@ Portable data can still contain OS-encrypted credentials and cookies that will n
 
 ## Linux AppImage
 
-Download [`Vast-1.1.0-x86_64.AppImage`](https://github.com/vstxx/vast-public/releases/download/v1.1.0/Vast-1.1.0-x86_64.AppImage). It runs on any recent 64-bit distribution and needs no FUSE 2 package. Vast picks Wayland or X11 automatically; to force X11, start it with `--ozone-platform=x11`.
+Download [`Vast-1.2.4-x86_64.AppImage`](https://github.com/vstxx/vast-public/releases/download/v1.2.4/Vast-1.2.4-x86_64.AppImage). It runs on any recent 64-bit distribution and needs no FUSE 2 package. Vast picks Wayland or X11 automatically; to force X11, start it with `--ozone-platform=x11`.
 
 ### Gear Lever (recommended)
 
@@ -128,12 +128,12 @@ Normal updates preserve profile data. Back up important data before a channel sw
 
 ## Verify a download
 
-The [release assets](https://github.com/vstxx/vast-public/releases/tag/v1.1.0) include SHA-256/SHA-512 lists, source provenance and update metadata. FFmpeg corresponding source is published with the [Video & Audio module release](https://github.com/vstxx/vast-public/releases/tag/avidae-module-v1.0.0).
+The [release assets](https://github.com/vstxx/vast-public/releases/tag/v1.2.4) include SHA-256/SHA-512 lists, source provenance and update metadata. FFmpeg corresponding source is published with the [Video & Audio module release](https://github.com/vstxx/vast-public/releases/tag/avidae-module-v1.0.0).
 
 For example, compute a local installer hash in PowerShell:
 
 ~~~powershell
-Get-FileHash .\Vast-Setup-1.1.0.exe -Algorithm SHA256
+Get-FileHash .\Vast-Setup-1.2.4.exe -Algorithm SHA256
 ~~~
 
-Compare it with the matching installer entry in [SHA256SUMS.txt](https://github.com/vstxx/vast-public/releases/download/v1.1.0/SHA256SUMS.txt). On Linux, run `sha256sum -c --ignore-missing SHA256SUMS-linux.txt` next to the AppImage and [SHA256SUMS-linux.txt](https://github.com/vstxx/vast-public/releases/download/v0.6.0/SHA256SUMS-linux.txt). Do not run a file with a mismatching hash. The [full update ZIP](https://github.com/vstxx/vast-public/releases/download/v0.6.0/Vast-0.6.0-update.zip) is an updater payload, not an MSIX package.
+Compare it with the matching installer entry in [SHA256SUMS.txt](https://github.com/vstxx/vast-public/releases/download/v1.2.4/SHA256SUMS.txt). On Linux, run `sha256sum -c --ignore-missing SHA256SUMS-linux.txt` next to the AppImage and [SHA256SUMS-linux.txt](https://github.com/vstxx/vast-public/releases/download/v1.2.4/SHA256SUMS-linux.txt). Do not run a file with a mismatching hash. The [full update ZIP](https://github.com/vstxx/vast-public/releases/download/v1.2.4/Vast-1.2.4-update.zip) is an updater payload, not an MSIX package.

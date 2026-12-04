@@ -41,11 +41,11 @@ Cookies and browser session state are included in normal profile handling where 
 
 Labs features may change faster than the stable browsing surface. Their UI, storage model, or compatibility behavior can change between releases.
 
-## Distribution and update limits in 1.1.0
+## Distribution and update limits in 1.2.4
 
-The direct Windows release is intentionally unsigned. Store certification and availability are separate from GitHub publication; Microsoft Store offers 0.5.5 until its 1.1.0 update is certified. Linux AppImages update themselves only when Vast can write to the AppImage and its folder. The direct standalone updater does not update Microsoft Store/MSIX or Portable installations.
+The direct Windows release is intentionally unsigned. Microsoft Store certification and availability are separate from GitHub publication. Linux AppImages update themselves only when Vast can write to the AppImage and its folder. The direct standalone updater does not update Microsoft Store/MSIX or Portable installations.
 
-The installed 0.4.2 automatic updater can fail during the next-start installer handoff. Its legacy feed stays pinned to 0.4.2; install 1.1.0 manually once to receive future automatic updates through the new feed. Direct and Store installations have separate default profile roots.
+The installed 0.4.2 automatic updater can fail during the next-start installer handoff. Its legacy feed stays pinned to 0.4.2; install 1.2.4 manually once to receive future automatic updates through the new feed. Direct and Store installations have separate default profile roots.
 
 An update installs only after every Vast process has closed; otherwise it waits for the next start and changes nothing. 0.5.4 was withdrawn on the day it was published: after its automatic update, Vast could keep running without showing a window. If that happened, restart Windows or end Vast in Task Manager, then open Vast; it updates to the current release.
 
