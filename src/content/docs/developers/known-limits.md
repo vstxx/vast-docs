@@ -47,7 +47,7 @@ The direct Windows release is intentionally unsigned. Microsoft Store certificat
 
 The installed 0.4.2 automatic updater can fail during the next-start installer handoff. Its legacy feed stays pinned to 0.4.2; install 1.2.4 manually once to receive future automatic updates through the new feed. Direct and Store installations have separate default profile roots.
 
-An update installs only after every Vast process has closed; otherwise it waits for the next start and changes nothing. 0.5.4 was withdrawn on the day it was published: after its automatic update, Vast could keep running without showing a window. If that happened, restart Windows or end Vast in Task Manager, then open Vast; it updates to the current release.
+On Windows Direct, a prepared update installs after every Vast process closes. If another process or Windows blocks installation, Vast keeps the prepared files and retries on a later close. 0.5.4 was withdrawn on the day it was published: after its automatic update, Vast could keep running without showing a window. If that happened, restart Windows or end Vast in Task Manager, then open Vast; it updates to the current release.
 
 Extensions, including Adblocker for Vast, do not run in private or temporary workspaces. A private download's saved file can remain on disk even though its history is not persisted. Retrying a download cannot restore expired authentication or a destroyed temporary session.
 

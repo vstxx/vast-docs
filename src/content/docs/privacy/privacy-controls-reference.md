@@ -27,7 +27,7 @@ The extension does not run in private or temporary workspaces. Browser cookie, f
 
 **Clear site data on close** targets configured domains.
 
-**Clear cookies/site data on exit** is broader and can sign you out across sites.
+**Clear when Vast closes** can clear cookies and other selected data across workspaces.
 
 ## Fingerprinting
 
@@ -47,7 +47,7 @@ Vast ships with compatibility-oriented exceptions for common real-time communica
 
 ## Local traces
 
-* **Disable history globally** — stop normal history recording.
+* **Workspace history** controls recording for the active workspace. See [History & Downloads](/using-vast/history-and-downloads/#workspace-history).
 * **Disable recently closed tabs** — stop maintaining the reopen list.
 * **Disable page text capture** — prevent local page-text capture used by relevant local features.
 * **Disable favicons** — stop storing/displaying site icons where that setting applies.
@@ -57,6 +57,10 @@ Vast ships with compatibility-oriented exceptions for common real-time communica
 
 Temporary/private sessions use nonpersistent browser partitions and do not load extensions. Persistent isolated sessions keep their own cookies and site storage across restarts; shared sessions use the default partition. Bookmarks and history remain browser-level state. Changing a privacy switch does not create anonymous browsing or fingerprint isolation. See [Tabs & Workspaces](/using-vast/tabs-and-workspaces/).
 
-## Fake browsing history
+## Delete browsing data
 
-Fake history is an optional local-noise experiment, off by default. It does not hide network traffic, website logs, operating-system records, or actual history from an attacker that has another data source. Use it only if you understand that narrow purpose.
+Open **Settings → Privacy → Delete browsing data**, or find it in the Command Palette. Select the data and the time range, then choose **Delete data**. This applies across workspaces, including Vast’s automatic backups. Cookies, site storage, cached files and site permissions are cleared for all time when selected. Extension data, bookmarks, saved sign-ins, active downloads and downloaded files are kept.
+
+## Clear when Vast closes
+
+In **Settings → Privacy**, select which data to clear on every exit. If Vast closes unexpectedly, it clears the selected data before loading pages the next time it starts. Per-site permission decisions can be reset through **Delete browsing data**.

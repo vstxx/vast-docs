@@ -16,9 +16,9 @@ A history entry can include:
 * last-visited time;
 * optional workspace association.
 
-### Disable history
+### Workspace history
 
-**Privacy → Disable history globally** stops normal browsing-history recording. This is separate from temporary-workspace behavior and from clearing history that already exists.
+Switch to the workspace you want to configure, then open **Settings → Privacy → Workspace history**. Choose **Record history**, **Off**, or **Cover history**. Off and Cover history pause recording and keep saved visits. Choose Record history again to see the saved visits. Temporary workspaces do not save browsing history.
 
 ### Remove history
 
@@ -33,13 +33,13 @@ Each deletion is saved immediately and offers **Undo**. Removing all history ask
 
 ### Clear history
 
-History can be cleared from Settings or the Command Palette.
+Use [Delete browsing data](/privacy/privacy-controls-reference/#delete-browsing-data) in Settings or from the Command Palette to clear history across workspaces.
 
 Pages that rewrite their own address many times a second with `history.replaceState` update one history entry instead of adding new ones, so they no longer push your real history out of the list.
 
-### Fake browsing history
+### Cover history
 
-Vast includes an optional privacy experiment that can add decoy-style local history noise. It is off by default. Do not treat it as a substitute for disabling history or as a guarantee against external observation.
+Cover history shows generated visits in the workspace’s History panel. Choose a routine, English or Polish, and a range of 7, 14 or 30 days. Use **Preview cover history** to see an example before enabling it. Sites, networks and the operating system can still observe activity.
 
 ## Recently Closed
 
@@ -50,6 +50,8 @@ Recently Closed exists separately from full history so you can recover accidenta
 The Downloads surface tracks active and completed downloads. A download record can include filename, source URL, MIME type, save path, progress, total size, transfer state, checksum, and locally determined safety status where available.
 
 Possible states include progressing, completed, cancelled, and interrupted. Supported downloads can also expose pause/resume and open/show-in-folder actions.
+
+In **Settings → Downloads**, change **Download folder** or turn on **Ask where to save each file**. **Use default** restores the system Downloads folder. Links, media menus and the PDF viewer use these preferences.
 
 ### Dangerous download warnings
 

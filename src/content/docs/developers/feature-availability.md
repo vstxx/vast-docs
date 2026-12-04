@@ -29,6 +29,10 @@ This reference describes Vast Browser `1.2.4`. Feature gates and defaults can ch
 | Video & Audio                               | Labs         | Review the individual switch, then **Download & Install** the module (Windows) |
 | Network Devices                             | Labs         | Review the individual switch for Network Devices      |
 | Automation                                  | Labs         | Review the individual switch for Automation           |
+| Agentic Use                                 | Labs         | Enable in Settings → Labs and approve a session in Vast |
+| Workspace history and cover history         | Available from `1.2.4` | Settings → Privacy → Workspace history |
+| Delete browsing data and Clear when Vast closes | Available from `1.2.4` | Settings → Privacy |
+| Download folder and per-file save prompt    | Available from `1.2.4` | Settings → Downloads |
 | Saved site sign-ins | Available | Settings > Security. Use a password-manager extension for website forms. |
 | Screen sharing of tabs, windows and screens | Available from `1.1.0` | Site permission; choose in the sharing picker |
 | Mouse lock, keyboard lock, multi-display full screen | Available from `1.1.0` | Site permissions |

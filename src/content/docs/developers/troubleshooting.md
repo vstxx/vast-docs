@@ -32,7 +32,7 @@ Confirm the feature is enabled, trigger a scan manually, allow the OS firewall p
 
 ## Vast does not offer to save a password
 
-Vast offers to save a login only after the sign-in worked, never in private or ephemeral workspaces, and not on sites where you chose **Never**. A password-manager extension that turns off browser password saving also turns Vast's manager off for that workspace. On Linux, a system key store (GNOME Keyring or KWallet) is required. See [Password Manager](/labs/password-manager/).
+For website forms, use a password-manager extension in a persistent workspace. For a prompt in Vast's own site sign-in dialog, choose **Remember** and check **Settings → Security → Saved site sign-ins**. Vast uses the operating system's key store to encrypt these credentials. See [Password Manager](/labs/password-manager/).
 
 ## An extension does not work fully
 
@@ -60,7 +60,7 @@ Return to the original workspace, verify that the website is still signed in, an
 
 ## The standalone updater returns 404
 
-The updater needs its version's public GitHub manifest and ZIP. A private candidate is not a public update feed. Check the [official release](https://github.com/vstxx/vast-public/releases/tag/v0.6.0), network access, and the URL shown in its log. A pre-publication `stable-v2.yml` 404 should clear after restarting against the public release. Do not replace a failed download with a file from an untrusted mirror.
+Check network access, the URL in the updater log, and the manifest and ZIP on the [latest official release](https://github.com/vstxx/vast-public/releases/latest). For the standalone updater and supported channels, see [Installation & Updates](/get-started/installation-and-updates/#standalone-updater).
 
 ## Video & Audio asks to download its runtime
 

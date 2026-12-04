@@ -23,9 +23,9 @@ Discovery is user-triggered. Active probing is separately disabled by default.
 
 Creates local macros from a limited set of visible browser actions. The current automation model is deliberately constrained and does not provide arbitrary shell execution or arbitrary page-script injection.
 
-## Password Manager (retired)
+## Agentic Use
 
-The built-in vault and `vast://passwords` are retired in 0.5.0. See [external password-manager guidance](/labs/password-manager/).
+Enable **Agentic Use** in **Settings → Labs** to let a local agent request access through Vast’s bundled command-line tool. Approve the session in Vast. Use the browser’s session controls to pause or stop access. Authorized agents can read and interact with signed-in pages, and may send what they read to their provider.
 
 ## Advanced Diagnostics
 

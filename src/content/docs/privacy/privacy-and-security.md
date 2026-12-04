@@ -63,7 +63,7 @@ Privacy controls can disable:
 * page text capture;
 * favicons.
 
-Vast can also use a temporary workspace by default for newly created workspaces.
+Vast can also use a temporary workspace by default for newly created workspaces. Use [Workspace history](/using-vast/history-and-downloads/#workspace-history) to set the history mode for one workspace, or [Delete browsing data](/privacy/privacy-controls-reference/#delete-browsing-data) to remove selected data across workspaces.
 
 ## HTTPS-only mode
 
@@ -79,7 +79,7 @@ Potentially dangerous downloads can trigger additional warnings.
 
 ## Password-manager extensions
 
-The native vault and its autofill controls are retired in 0.5.0. External extensions manage their own permissions, unlock flows, and autofill behavior. Their smoke-test evidence is limited; see [Password Manager (retired)](/labs/password-manager/).
+Password-manager extensions handle website forms, including unlock and autofill. Vast can remember credentials entered in its own site sign-in dialog. See [Password Manager](/labs/password-manager/) for saved site sign-ins and exporting passwords saved by Vast 1.1.0.
 
 ## Security boundaries
 

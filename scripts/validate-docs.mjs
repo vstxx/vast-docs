@@ -67,6 +67,10 @@ const config = await readFile(new URL('../astro.config.mjs', import.meta.url), '
 if (!routes.has('/releases/1-1-0/')) failures.push('missing historical 1.1.0 release page');
 if (!routes.has('/releases/1-2-4/')) failures.push('missing current 1.2.4 release page');
 if (!config.includes("'releases/1-2-4'")) failures.push('missing 1.2.4 sidebar release entry');
+for (const page of ['index.mdx', 'developers/faq.md']) {
+  const source = await readFile(join(root, page), 'utf8');
+  if (!source.includes('](/releases/1-2-4/)')) failures.push(`${page}: must link to the current release notes`);
+}
 if (!routes.has('/releases/0-6-0/')) failures.push('missing historical 0.6.0 release page');
 if (!routes.has('/releases/0-5-5/')) failures.push('missing historical 0.5.5 release page');
 const currentRelease = await readFile(join(root, 'releases/1-2-4.md'), 'utf8');

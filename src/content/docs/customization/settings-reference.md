@@ -61,7 +61,7 @@ The side panel (notes, bookmarks, and history) has its visibility button beside 
 
 ## Labs
 
-Individual switches exist for Video & Audio, Network Devices, Automation, Advanced Diagnostics, and Spoofing tools. Fresh onboarding selects individual Labs through `DEFAULT_DATA`; the generic `DEFAULT_SETTINGS` fallback is fail closed. Global `labs.enabled` does not gate individual features. The built-in Password Manager is retired in 0.5.0.
+Individual switches exist for Video & Audio, Network Devices, Automation, Diagnostics, Spoofing, and [Agentic Use](/labs/vast-labs/#agentic-use). Setup can select individual Labs. Agentic Use starts off.
 
 ## Network
 
@@ -85,7 +85,7 @@ Developer Mode, tab DevTools, active-webview reload, application-chrome reload, 
 
 ## Privacy
 
-Built-in common-tracker blocking, tracking-parameter cleaning, optional affiliate-parameter removal, third-party cookie blocking, cookie/login exceptions, fingerprinting protection and exceptions, WebRTC policy and exceptions, leak-test shortcut, fake history, clear-on-exit, temporary-workspace default, history disable, Recently Closed disable, page-text capture disable, favicon disable, and site-data clearing.
+Built-in common-tracker blocking, tracking-parameter cleaning, optional affiliate-parameter removal, third-party cookie blocking, cookie/login exceptions, fingerprinting protection and exceptions, WebRTC policy and exceptions, leak-test shortcut, **Workspace history**, temporary-workspace default, Recently Closed disable, page-text capture disable, favicon disable, [Delete browsing data and Clear when Vast closes](/privacy/privacy-controls-reference/#delete-browsing-data), and site-data clearing.
 
 The native ad-block engine and its filter-list controls were removed in 0.3.0. Configure filter lists, custom ad-block rules, and ad-block allowlists in the optional [Adblocker for Vast](/extensions/adblocker-for-vast/) extension. The privacy page groups normal controls in two columns and longer exception inputs below; narrower windows use the available width.
 
@@ -95,7 +95,11 @@ Enable switch, browser profile, languages, timezone, Do Not Track, custom user a
 
 ## Security
 
-HTTPS-only mode, external-link confirmation, dangerous-download warnings, reset security settings, and permission defaults for camera, microphone, location, notifications, clipboard, and fullscreen.
+HTTPS-only mode, external-link confirmation, dangerous-download warnings, reset security settings, permission defaults, per-site permissions, and [Saved site sign-ins](/labs/password-manager/#site-sign-ins).
+
+## Downloads
+
+Set the **Download folder** or enable **Ask where to save each file**. See [History & Downloads](/using-vast/history-and-downloads/#downloads).
 
 ## Site Data
 
