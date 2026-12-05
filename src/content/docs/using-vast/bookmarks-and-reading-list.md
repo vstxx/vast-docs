@@ -26,11 +26,11 @@ The bookmarks bar can be:
 
 * hidden;
 * always visible;
-* visible only on New Tab.
+* visible only on New Tab, the default for new profiles.
 
 ### Side panel and Command Palette
 
-Bookmarks are available from the sidebar and are searchable from the Command Palette. Opening a bookmark from a fresh New Tab can reuse that tab instead of creating unnecessary tab clutter.
+Bookmarks are available from the sidebar and are searchable from the Command Palette. A regular click opens the bookmark in the current tab.
 
 ## Reading List
 

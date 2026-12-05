@@ -52,7 +52,7 @@ Include the Vast version, platform, clear reproduction steps, expected behavior,
 
 ## A downloaded file is missing from the side panel
 
-Confirm you are running the current direct release, 1.2.4. The download fixes introduced in 0.3.0 cover workspaces created early at startup and recover active records after an interface reload. Inspect the Downloads panel and the chosen filesystem location separately. Temporary-session records are not durable history, and clearing a record does not delete its file.
+Check the Downloads panel and the save location separately. **Settings → Downloads** shows the default folder and whether Vast asks where to save each file. Removing a history entry keeps the file on disk. A temporary workspace can save files without keeping a durable download history. [History & Downloads](/using-vast/history-and-downloads/#downloads)
 
 ## Retry fails for a signed-in download
 
@@ -78,11 +78,11 @@ Use Microsoft Store to check for updates. The standalone direct updater cannot u
 
 Close every instance of that Vast installation normally, reopen it, and review any Windows prompt. Check the update status in Settings and preserve the log if the problem repeats. Portable, unpacked, and renamed copies do not use the normal installed-browser automatic update path. Avoid repeated manual changes to application files while Vast is running.
 
-If Vast shows **Update could not finish**, another Vast process was still running, so the installer waited and changed nothing. Close every Vast window, check Task Manager for a leftover **Vast** process (end it, or restart Windows), then open Vast again to retry.
+If Vast shows **Update could not finish**, another Vast process was still running, so the installer waited and changed nothing. Close every Vast window, check Task Manager for a leftover **Vast** process (end it, or restart Windows), then open Vast and close it normally again to retry.
 
 ## Vast does not appear after an update
 
-This affected 0.5.4, which was withdrawn: after its automatic update, Vast could keep running without a window, and opening it again did nothing. Restart Windows, or end **Vast** in Task Manager, then open Vast. It updates to the current release, which always shows its window after an update.
+This affected 0.5.4, which was withdrawn: after its automatic update, Vast could keep running without a window, and opening it again did nothing. Restart Windows, or end **Vast** in Task Manager, then open Vast. Update to the current release once Vast opens.
 
 ## Purist or a menu does not respond
 

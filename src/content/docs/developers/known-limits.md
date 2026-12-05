@@ -7,11 +7,11 @@ Some capabilities are intentionally conservative in the current release.
 
 ## Platform support
 
-Windows x64 is the most extensively tested packaging target. Linux x64 ships as an AppImage from 0.6.0 and uses the standard Electron runtime: the patched runtime that provides full Chrome Web Store compatibility for extensions such as password managers is Windows-only, and Video & Audio is not available on Linux. macOS build targets exist but are not release-supported.
+Windows x64 is the most extensively tested release target. Linux x64 ships as an AppImage using standard Electron. The patched extension runtime and Video & Audio are Windows-only. macOS remains a development build target.
 
 ## Storage
 
-The current primary Vast-owned application state uses JSON-based storage. More advanced database-backed storage may appear later, but should not be assumed today.
+The live Vast profile uses SQLite. Vast keeps a JSON compatibility snapshot for recovery and export. Chromium manages website storage in its own profile files. [Data, Backup & Migration](/privacy/data-backup-and-migration/)
 
 ## Reader mode
 
@@ -27,7 +27,7 @@ Fingerprint and identity spoofing is best-effort and cannot guarantee that every
 
 ## Extensions
 
-Extension compatibility varies. Some Chrome APIs or complex extension assumptions may be partially supported or unsupported. The Chrome Web Store can be browsed inside Vast and extensions installed with **Install in Vast** or a pasted listing URL. Manifest V2 extensions that block web requests stay installed but are not loaded on the current browser engine. Extensions do not run in private/ephemeral sessions. Password-manager evidence covers smoke tests only.
+Extension compatibility varies. Some Chrome APIs or complex extension assumptions may be partially supported or unsupported. On Windows with the patched runtime, the Chrome Web Store can be browsed inside Vast and extensions installed with **Install in Vast** or a pasted listing URL. Manifest V2 extensions that block web requests stay installed but are not loaded on the current browser engine. Extensions do not run in private/ephemeral sessions. Password-manager evidence covers smoke tests only.
 
 ## Password portability
 

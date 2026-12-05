@@ -24,7 +24,7 @@ The catalog lists Bitwarden and Proton Pass with upstream publisher attribution;
 
 Since 0.5.5 you can browse the Chrome Web Store inside Vast. On an extension's listing, Vast shows its own **Install in Vast** button beside the address bar; the store page itself gets no special access. Pasting a listing URL into Extensions still works. Either way, review the package, compatibility, and requested permissions before approving it.
 
-Store browsing is enabled only on the patched browser engine that ships with Vast. Installing from the store does not mean every Chrome extension works in Vast.
+Chrome Web Store browsing and installation require the patched Windows runtime. Compatibility depends on the APIs and permissions each extension uses.
 
 ### Manifest V2 extensions that block web requests
 
@@ -61,6 +61,12 @@ An extension can use:
 ## Content blocking
 
 Content-blocking extensions such as [Adblocker for Vast](/extensions/adblocker-for-vast/) use an opt-in network-provider capability that filters requests in normal workspaces after Vast's built-in privacy checks. A provider sees only requests its declared host permissions cover, and private workspaces never load extensions.
+
+## Extension updates
+
+In **Extensions → Installed**, use **Check for updates** to check immediately. Vast's scheduled checks account for time your device spent asleep.
+
+If an update asks for new permissions, the installed version stays active until you approve the request. The approval can remain pending while offline. If the new version fails to start, Vast tries to restore the previous version from a verified copy. Use **Check for updates** to retry the failed version.
 
 ## Permissions
 

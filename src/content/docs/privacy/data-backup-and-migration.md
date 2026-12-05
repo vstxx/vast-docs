@@ -60,6 +60,10 @@ When you choose another data directory, Vast:
 
 The previous data directory is left in place rather than being silently deleted.
 
+## Live profile storage
+
+Since Vast 1.1.0, the live Vast profile is stored in `ProfileStorage/profile.sqlite`. On the first launch after upgrading from an older JSON profile, Vast migrates it into SQLite. A `vast-data.json` snapshot is kept for compatibility and refreshed on normal exit. A full export uses a fresh snapshot, and a restored profile initializes its own database. Chromium keeps website session data in separate files within the profile.
+
 ## Full `.vastbackup` export
 
 **Export all Vast data** creates a ZIP-formatted `.vastbackup` archive. A normal export contains:
@@ -84,18 +88,20 @@ Vast can create local JSON restore points for Vast-owned state in addition to fu
 
 ## Password portability
 
-The built-in Password Manager is retired in 0.5.0. Use an external manager's documented export and recovery process. Existing OS-encrypted credentials and cookies may not decrypt under another Windows account or on another machine. A full backup does not guarantee external-vault or website-session portability. Treat any plaintext credential export as a secret.
+For website passwords saved by Vast 1.1.0, use **Settings → Security → Website passwords from Vast 1.1** to export a CSV, then import it into your password-manager extension. Confirm the import and delete the CSV. Use your extension's own backup or sync feature for its vault. [Password migration](/labs/password-manager/)
+
+Vast's saved site sign-ins and Chromium cookies can depend on the operating system account and device. An archive can contain credentials that cannot be decrypted on another machine.
 
 ## Website-session portability
 
 Cookies and browser session files can be backed up, but a website's login session is not guaranteed to survive a move. Browser encryption, server-side invalidation, device binding, or account security can all make a copied session unusable.
 
-## What an update does not mean
+## Updates and your profile
 
-Updating the Vast application is separate from moving/clearing your profile. Normal updater behavior is designed to preserve profile data rather than replace it with application files.
+Updates replace application files and preserve the profile. Any data you select under **Clear when Vast closes** is cleared during a normal quit, including when you quit to apply a Windows Direct update. [Clear when Vast closes](/privacy/privacy-controls-reference/#clear-when-vast-closes)
 
-## Download history and updates in 0.3.0
+## Download records and files
 
 Persistent download records are saved separately from high-frequency progress updates and survive normal restart. Temporary-session download records are not part of durable history. Neither a profile backup nor a download record necessarily contains the downloaded file itself; back up that file from its save location if needed.
 
-The direct updater preserves the profile while replacing application runtime files. Microsoft Store manages its own package updates, and Portable must be updated with the Portable release. Avoid downgrading or opening one profile concurrently from different installations.
+Keep different versions or installations on separate profiles. See [Installation & Updates](/get-started/installation-and-updates/) for each package.

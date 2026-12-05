@@ -5,7 +5,7 @@ description: "Enable optional experimental tools and understand their feature ga
 
 Vast Labs contains experimental features with individual controls and a narrower compatibility envelope than normal browsing.
 
-Fresh onboarding selects individual Labs through `DEFAULT_DATA.settings.labs`. The generic `DEFAULT_SETTINGS.labs` fallback remains fail closed. The global `labs.enabled` field does not gate individual features: review each feature switch in Settings rather than assuming a master switch controls availability.
+Use the individual switches in **Settings → Labs** to control which features are available. Setup offers Video & Audio, Network Devices, Automation, Advanced Diagnostics, and Spoofing. Agentic Use starts off.
 
 Turning a Labs feature off hides and blocks it, but does not automatically delete its local data.
 

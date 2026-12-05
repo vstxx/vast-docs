@@ -11,6 +11,8 @@ The address bar accepts both URLs and search queries. If the input resolves to a
 
 Use `Ctrl/Cmd+L` to focus the address bar from anywhere in the browser.
 
+Address bar suggestions rank pages by how frequently and recently you visited them. Visits imported from another browser count toward this ranking. See [Data, Backup & Migration](/privacy/data-backup-and-migration/) for browser import.
+
 ### Search-engine shortcuts
 
 Prefix a query with a supported shortcut to route it directly:

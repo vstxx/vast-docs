@@ -1,5 +1,5 @@
 ---
-title: "Password Manager"
+title: "Website Passwords & Site Sign-ins"
 description: "Use a password-manager extension for website forms and manage saved site sign-ins in Vast."
 ---
 
@@ -7,11 +7,13 @@ In Vast **1.2.4**, browser extensions handle website password saving and filling
 
 ## Site sign-ins
 
-When a site asks you to sign in through Vast's own dialog, choose **Remember** to reuse those credentials. Use the dialog or **Settings → Security → Saved site sign-ins** to forget a saved login. Vast encrypts these credentials using the operating system's key store.
+For HTTP Basic and Digest authentication, choose **Remember** in Vast's sign-in dialog to reuse the credentials. Use the dialog or **Settings → Security → Saved site sign-ins** to forget a saved login. Vast encrypts these credentials using the operating system's key store.
 
 ## Export passwords saved by Vast 1.1.0
 
-Open **Settings → Security → Website passwords from Vast 1.1** and export the saved logins as CSV. Import that file into your password-manager extension. After you verify the import, delete the old saved entries from Vast. A CSV contains readable passwords, so keep it private and delete the file when you finish.
+1. Open **Settings → Security → Website passwords from Vast 1.1** and choose **Export**. This row appears when the profile contains website passwords from 1.1.0.
+2. Import the CSV into your password-manager extension and check that your logins are present.
+3. Delete the unencrypted CSV. Use **Delete** in the same Vast settings row when you are ready to remove the old copies.
 
 ## Limits
 

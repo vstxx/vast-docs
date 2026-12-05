@@ -22,6 +22,10 @@ Windows x64 is the most extensively tested release target. Linux x64 ships as an
 The Windows installer, Portable, and standalone updater are intentionally not Authenticode-signed. Windows displays **Unknown publisher**, and SmartScreen may warn. Microsoft Defender may hold the first launch of a new build for up to a minute while it scans it. Download only from Vast's official site or its public GitHub release and compare published checksums before running. This is separate from Microsoft Store signing and certification.
 :::
 
+## Upgrade from 1.1.0
+
+A normal update keeps tabs, workspaces, bookmarks, history, notes and extensions. If you saved website passwords in 1.1.0, export them from **Settings → Security → Website passwords from Vast 1.1**, then import them into your password-manager extension. Check the import and delete the unencrypted CSV. [Password migration](/labs/password-manager/#export-passwords-saved-by-vast-110)
+
 ## Install and choose defaults
 
 Run the installer and choose the installation directory. Application files and your profile are separate; changing the installation directory does not move the profile.
@@ -32,13 +36,13 @@ The installer does not include the Video & Audio runtime. Open [Video & Audio](/
 
 ## Background updates for installed direct copies
 
-Eligible packaged direct installations check for updates shortly after startup. When an update is available, Vast downloads it in the background and verifies it before preparing installation for when you quit.
+Eligible packaged direct installations check for updates shortly after startup. Vast downloads and verifies available updates in the background. Version 1.2.4 and later apply a prepared update on quit. Earlier versions follow their existing updater flow.
 
 Installed 0.4.3 and later use `stable-v2.yml` for automatic updates to 1.2.4.
 
 **Important for 0.4.2 users:** its automatic updater can fail at the next-start installer handoff. The public legacy feed `latest.yml` is therefore pinned to 0.4.2. Close Vast and run the 1.2.4 installer or standalone updater once; do not wait for 0.4.2 to install 1.2.4 automatically. A direct-install upgrade preserves the profile.
 
-Close Vast normally to apply a prepared update. Choose **Restart to update** to reopen Vast after installation. If Windows or another Vast process blocks the update, Vast keeps the prepared files and retries on a later close. Protected installation locations can require Windows elevation.
+Close Vast normally to apply a prepared update. Choose **Restart and update** in the update notification to reopen Vast after installation. If Windows or another Vast process blocks the update, Vast keeps the prepared files and retries on a later close. Protected installation locations can require Windows elevation.
 
 The installation and profile are matched when preparing an update, including custom installation and data paths. Portable, renamed executables, unpacked copies, development builds, and Store installations do not use this normal installed-browser automatic path. Read the update status in Settings when automatic updates are unavailable.
 
@@ -48,7 +52,7 @@ The installation and profile are matched when preparing an update, including cus
 
 The [Vast 1.2.4 standalone updater](https://github.com/vstxx/vast-public/releases/download/v1.2.4/VastUpdater-1.2.4.exe) downloads the public update manifest and verifies the update ZIP before replacing an existing direct installation's runtime. It also removes the Video & Audio runtime that versions before 0.6.0 bundled. It is not a fresh-install package.
 
-Close Vast and use the updater for an existing direct installation. If installation detection fails, review the log and the updater's explicit installation-path option instead of pointing it at a profile directory.
+Close Vast and use the updater for an existing direct installation. If installation detection fails, review the log and use `--install-path` with the folder containing the installed `Vast.exe`.
 
 **Do not use this executable for Microsoft Store/MSIX or Portable.** A Store package must be updated by Microsoft Store. The standalone executable does not provide a Store migration or a dedicated MSIX-detection guarantee.
 
@@ -118,7 +122,7 @@ echo 'kernel.apparmor_restrict_unprivileged_userns=0' | sudo tee /etc/sysctl.d/6
 
 ### Linux differences
 
-The Linux build uses the standard Electron runtime. Vast's patched runtime, which provides full Chrome Web Store compatibility for extensions such as password managers, is built for Windows only; on Linux, extensions run with standard Electron extension support. Video & Audio, Microsoft Store, Portable and the standalone updater are Windows-only.
+Linux uses standard Electron. The patched extension runtime and Video & Audio are Windows-only. Extension compatibility on Linux depends on the APIs each extension uses.
 
 ## Profile data and channel changes
 
